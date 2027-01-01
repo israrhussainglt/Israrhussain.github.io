@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Israr Hussain, AI Engineer</title>
+<meta name="description" content="Israr Hussain is an AI engineer in Gilgit, Pakistan, building LLM agents, retrieval systems and computer vision models.">
+<meta property="og:title" content="Israr Hussain, AI Engineer">
+<meta property="og:description" content="LLM agents, retrieval systems and computer vision, built in Gilgit, Pakistan.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600..900&family=Red+Hat+Text:wght@400..700&family=Noto+Nastaliq+Urdu:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#10163a">
+<script>document.documentElement.classList.add("js","opening")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top over">
+  <div class="nav wrap">
+    <a class="nav-name" href="#top">Israr Hussain</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero night" id="top">
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <h1>Israr Hussain</h1>
+        <p class="role">Agentic AI Engineer</p>
+        <p class="actions"><a class="btn" href="#projects">See my projects</a></p>
+      </div>
+      <div class="orbit" id="orbit">
+        <canvas class="back" aria-hidden="true"></canvas>
+        <div class="disc"><img src="assets/israr-cutout.png" width="249" height="249" alt="Portrait of Israr Hussain in a grey suit and navy tie"></div>
+        <canvas class="front" aria-hidden="true"></canvas>
+        <p class="legend"><span class="rag">Agents and RAG</span> <span class="vision">Computer vision</span> <span class="career">Experience and skills</span></p>
+      </div>
+      <section class="ask" id="ask" aria-labelledby="ask-h">
+        <h2 id="ask-h">Ask about my work</h2>
+        <form id="ask-form" role="search">
+      <label class="vh" for="q">Your question</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Has he deployed models to production?">
+      <button class="btn" type="submit">Find answer</button>
+    </form>
+        <div class="chips">
+      <button type="button">Which projects use RAG?</button>
+      <button type="button">Any healthcare work?</button>
+      <button type="button">Has he used FastAPI?</button>
+      <button type="button">What did he study?</button>
+    </div>
+        <div id="answers" aria-live="polite"></div>
+        <p class="note">Each dot is a passage from this page. Ask something and the closest matches light up.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section split" id="about">
+    <h2>About</h2>
+    <div>
+      <p class="big">I design and build AI agents, retrieval systems and computer vision models, then turn them into products people can use.</p>
+      <p>I’m from Gilgit, Pakistan, where I studied computer science at Karakorum International University. Many of my projects start with problems close to home: farming advice in Urdu, medical records in an emergency, and food that would otherwise be wasted.</p>
+    </div>
+  </section>
+
+  
+
+  <section class="wrap section" id="projects">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="rag" aria-pressed="false">RAG and LLMs</button>
+      <button type="button" data-f="vision" aria-pressed="false">Computer vision</button>
+      <button type="button" data-f="health" aria-pressed="false">Healthcare</button>
+    </div>
+    <p class="vh" id="count" aria-live="polite"></p>
+
+    <div class="stack">
+    <article class="project card" id="pulseid" data-c="rag health">
+      <div>
+        <h3>PulseID</h3>
+        <p class="kind">Final-year project, digital medical identity</p>
+        <p data-p="PulseID" data-k="healthcare medical health hospital">One medical record per person, tied to their National ID. Doctors, patients and hospital staff each get their own portal, and a QR code gives first responders the facts they need in an emergency.</p>
+        <p data-p="PulseID" data-k="healthcare medical rag llm">A separate FastAPI service drafts medical reports using retrieval over the patient’s records. Risk flags come from fixed clinical thresholds, so every flag explains itself.</p>
+        <p class="stack" data-p="PulseID tech stack">Next.js, TypeScript, Express, Python, FastAPI, PostgreSQL, Groq</p>
+        <a class="more" href="https://github.com/israrhussainglt/Final-Year-Project-FYP-">PulseID on GitHub</a>
+      </div>
+      <div class="panel" id="demo-pulse">
+        <h4>Open this sample record as a</h4>
+        <div class="seg" role="group" aria-label="Role">
+          <button type="button" data-role="d" aria-pressed="true">Doctor</button>
+          <button type="button" data-role="p" aria-pressed="false">Patient</button>
+          <button type="button" data-role="a" aria-pressed="false">Hospital admin</button>
+          <button type="button" data-role="r" aria-pressed="false">First responder</button>
+        </div>
+        <ul class="record">
+          <li data-see="dpar">Blood group, allergies<span>B+, penicillin</span></li>
+          <li data-see="dpa">Appointments<span>Tuesday, 10:30</span></li>
+          <li data-see="dp">Visits and diagnoses<span>Type 2 diabetes</span></li>
+          <li data-see="dp">Prescriptions<span>Metformin 500 mg</span></li>
+          <li data-see="dp">Record access history<span>Opened by 2 doctors</span></li>
+        </ul>
+        <p class="say" aria-live="polite">Doctors work with the full patient record.</p>
+      </div>
+    </article>
+
+    <article class="project card" id="agrodoc" data-c="rag">
+      <div>
+        <h3>AgroDoc, the Smart Farmer Assistant</h3>
+        <p class="kind">Agricultural assistant in Urdu and English</p>
+        <p data-p="AgroDoc" data-k="agriculture farming crops rag llm retrieval multilingual">Farmers ask about crops, soil or weather by typing or speaking, in Urdu or English. AgroDoc uses RAG to answer from trusted agricultural documents and live weather data, then reads the answer aloud.</p>
+        <p data-p="AgroDoc" data-k="agriculture farming">It is designed for people who don’t usually use software: a simple interface, voice in and out, and basic functions that work offline.</p>
+        <p class="stack" data-p="AgroDoc tech stack">React, TypeScript, Flask, ChromaDB, Hugging Face embeddings, Groq, Whisper</p>
+        <a class="more" href="https://github.com/israrhussainglt/Smart-Farmer-Assistant-app">AgroDoc on GitHub</a>
+      </div>
+      <div class="panel" id="demo-agro">
+        <p class="urdu" lang="ur" dir="rtl">گندم کو پانی کب دینا چاہیے؟</p>
+        <h4>“When should I water wheat?”</h4>
+        <div class="seg" role="group" aria-label="How the farmer asks">
+          <button type="button" data-in="speak" aria-pressed="true">Speak it</button>
+          <button type="button" data-in="type" aria-pressed="false">Type it</button>
+        </div>
+        <ol class="steps">
+          <li>Whisper turns speech into text</li>
+          <li>Multilingual embeddings encode the question</li>
+          <li>ChromaDB finds the closest passages</li>
+          <li>The LLM answers from those passages</li>
+          <li>The answer is read aloud</li>
+        </ol>
+        <button class="btn play" type="button">Run it again</button>
+      </div>
+    </article>
+
+    <article class="project card" id="fodas" data-c="rag">
+      <div>
+        <h3>GB-FoDAS</h3>
+        <p class="kind">Food donation app for Android and iOS</p>
+        <p data-p="GB-FoDAS" data-k="mobile food ngo flutter app">A mobile app that cuts food waste by connecting donors with NGOs, with volunteers handling delivery. It covers listings, live status tracking, in-app chat, maps and push notifications.</p>
+        <p data-p="GB-FoDAS" data-k="llm generative mobile">An AI meal planner suggests recipes from available ingredients and dietary needs.</p>
+        <p class="stack" data-p="GB-FoDAS tech stack">Flutter, Dart, Appwrite, Firebase Cloud Messaging, OpenRouter</p>
+        <a class="more" href="https://github.com/israrhussainglt/GB-Fodas">GB-FoDAS on GitHub</a>
+      </div>
+      <div class="panel" id="demo-food">
+        <h4>Deliver a donation</h4>
+        <div class="route" aria-hidden="true"><i></i><b></b><b></b><b></b><b></b></div>
+        <div class="route-names" aria-hidden="true"><span>Listed</span><span>Scheduled</span><span>Picked up</span><span>Delivered</span></div>
+        <p class="say" aria-live="polite">A donor lists food with photos, a pickup time and an expiry date.</p>
+        <button class="btn play" type="button">Accept the delivery</button>
+      </div>
+    </article>
+    </div>
+
+    <h3 class="sub">Models and tools</h3>
+    <ul class="cards">
+      <li class="card" id="mri" data-c="vision health"><svg class="curve" viewBox="0 0 480 236" role="img" aria-label="Accuracy over 32 training epochs. Validation accuracy rises from 50 to 93 percent."><path class="g" d="M46 162.4H466"/><text x="38" y="167.4" text-anchor="end">50%</text><path class="g" d="M46 94.2H466"/><text x="38" y="99.2" text-anchor="end">75%</text><path class="g" d="M46 26.0H466"/><text x="38" y="31.0" text-anchor="end">100%</text><path class="t" pathLength="1" d="M46.0 163.5L59.5 152.8L73.1 124.5L86.6 110.6L100.2 98.7L113.7 96.3L127.3 83.6L140.8 75.2L154.4 71.6L167.9 62.8L181.5 58.5L195.0 55.5L208.6 51.2L222.1 47.7L235.7 51.4L249.2 46.0L262.8 41.4L276.3 40.1L289.9 40.4L303.4 40.1L317.0 38.3L330.5 37.8L344.1 38.0L357.6 33.6L371.2 35.1L384.7 38.2L398.3 33.9L411.8 35.0L425.4 35.6L438.9 36.1L452.5 35.0L466.0 31.6"/><path class="v" pathLength="1" d="M46.0 162.4L59.5 132.5L73.1 110.6L86.6 105.0L100.2 103.3L113.7 91.4L127.3 86.5L140.8 82.7L154.4 74.8L167.9 67.3L181.5 62.7L195.0 59.5L208.6 58.8L222.1 57.7L235.7 57.3L249.2 53.9L262.8 48.4L276.3 43.7L289.9 49.9L303.4 46.7L317.0 45.0L330.5 48.6L344.1 42.6L357.6 43.5L371.2 43.5L384.7 41.8L398.3 43.3L411.8 42.8L425.4 42.8L438.9 39.4L452.5 43.5L466.0 45.2"/><text x="46" y="198">Epoch 1</text><text x="466" y="198" text-anchor="end">Epoch 32</text><path class="v key" d="M46 221h22"/><text x="76" y="226">Validation accuracy</text><path class="t key" d="M246 221h22"/><text x="276" y="226">Training accuracy</text></svg><h4>Alzheimer’s MRI classification</h4><p data-p="Alzheimer’s MRI classification" data-k="healthcare medical computer vision deep learning">A TensorFlow CNN that sorts brain MRI scans into demented and non-demented.</p><p data-p="Alzheimer’s MRI classification" data-k="accuracy result healthcare medical"><b>93% accuracy</b> on 1,280 test images it had not seen, with an AUC of 0.98.</p><a href="https://github.com/israrhussainglt/Machine-Learniing-Alzhmier-diseases-classification" aria-label="Alzheimer’s MRI classification code">View code</a></li>
+      <li class="card" id="skin" data-c="vision health"><svg class="curve" viewBox="0 0 480 236" role="img" aria-label="Accuracy over 15 training epochs. Validation accuracy peaks at 84.9 percent in epoch 12."><path class="g" d="M46 162.4H466"/><text x="38" y="167.4" text-anchor="end">50%</text><path class="g" d="M46 94.2H466"/><text x="38" y="99.2" text-anchor="end">75%</text><path class="g" d="M46 26.0H466"/><text x="38" y="31.0" text-anchor="end">100%</text><path class="t" pathLength="1" d="M46.0 132.2L76.0 101.8L106.0 95.0L136.0 92.2L166.0 82.5L196.0 79.1L226.0 76.3L256.0 72.7L286.0 70.9L316.0 69.3L346.0 59.0L376.0 52.7L406.0 49.7L436.0 47.6L466.0 45.0"/><path class="v" pathLength="1" d="M46.0 111.5L76.0 107.7L106.0 105.4L136.0 97.1L166.0 93.9L196.0 92.4L226.0 83.7L256.0 89.1L286.0 91.6L316.0 91.6L346.0 71.5L376.0 67.2L406.0 76.6L436.0 71.5L466.0 78.0"/><text x="46" y="198">Epoch 1</text><text x="466" y="198" text-anchor="end">Epoch 15</text><path class="v key" d="M46 221h22"/><text x="76" y="226">Validation accuracy</text><path class="t key" d="M246 221h22"/><text x="276" y="226">Training accuracy</text></svg><h4>Skin disease classification</h4><p data-p="Skin disease classification" data-k="healthcare medical computer vision deep learning">Transfer learning with a pre-trained EfficientNet B3, tuned with data augmentation and hyperparameter search.</p><p data-p="Skin disease classification" data-k="accuracy result healthcare medical">Trained on 16,280 images in four classes. Validation accuracy peaked at <b>84.9%</b>.</p><a href="https://github.com/israrhussainglt/Skin-Diseases-Classification-using-Pre-train-Efficient-B3-model" aria-label="Skin disease classification code">View code</a></li>
+      <li class="card" id="doc" data-c="rag"><h4>AI document assistant</h4><p data-p="AI document assistant" data-k="rag llm retrieval chatbot">Upload a document, ask questions and get answers with source citations, using RAG. Built with FastAPI, React and ChromaDB.</p><a href="https://github.com/israrhussainglt/AI-Document-Assistant-" aria-label="AI document assistant code">View code</a></li>
+      <li class="card" id="road" data-c="vision"><h4>Gilgit road detection</h4><p data-p="Gilgit road detection" data-k="computer vision deep learning object">A YOLOv8 model that spots turns and obstacles, trained on road images collected and annotated in Gilgit.</p><a href="https://github.com/israrhussainglt/Road-Detection-on-Gilgit-Baltistan" aria-label="Gilgit road detection code">View code</a></li>
+      <li class="card" id="ocr" data-c="vision"><h4>Image-to-text extraction</h4><p data-p="Image-to-text extraction" data-k="computer vision ocr">A Python OCR system with image preprocessing that improves accuracy across formats.</p></li>
+    </ul>
+    <p><a class="more" href="https://github.com/israrhussainglt?tab=repositories">All repositories on GitHub</a></p>
+  </section>
+
+  <section class="band" id="experience">
+    <div class="wrap section split">
+      <h2>Experience</h2>
+      <div class="line">
+      <div class="job" id="strat" data-c="career">
+        <p class="when">2026 to present</p>
+        <div>
+          <h3>Agentic AI Engineer, StratAgile</h3>
+          <ul>
+            <li data-p="Agentic AI Engineer, StratAgile" data-k="work job current llm agents">Build LLM-powered agents that plan, use tools and automate multi-step tasks.</li>
+            <li data-p="Agentic AI Engineer, StratAgile" data-k="work job agents">Help design and test agent solutions for real business use cases.</li>
+            <li data-p="Agentic AI Engineer, StratAgile" data-k="work job agents">Work with the team to improve prompts, tool integrations and agent performance.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job" id="bee" data-c="career">
+        <p class="when">2025 to 2026</p>
+        <div>
+          <h3>AI Engineer, Beeneural</h3>
+          <ul>
+            <li data-p="AI Engineer, Beeneural" data-k="work job">Designed and developed LLM-powered applications and automation workflows.</li>
+            <li data-p="AI Engineer, Beeneural" data-k="work job">Built and fine-tuned machine learning and generative AI models.</li>
+            <li data-p="AI Engineer, Beeneural" data-k="work job team">Integrated AI features into production applications with cross-functional teams.</li>
+            <li data-p="AI Engineer, Beeneural" data-k="work job">Tested and optimized models for accuracy, efficiency and scalability.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job" id="sgt" data-c="career">
+        <p class="when">2024 to 2025</p>
+        <div>
+          <h3>Machine Learning Engineer, Silicon Global Tech</h3>
+          <ul>
+            <li data-p="Machine Learning Engineer, Silicon Global Tech" data-k="work job">Trained regression, classification, clustering and neural network models, from raw data through evaluation and tuning.</li>
+            <li data-p="Machine Learning Engineer, Silicon Global Tech" data-k="work job cloud">Deployed models to production with Flask, FastAPI, AWS and GCP.</li>
+            <li data-p="Machine Learning Engineer, Silicon Global Tech" data-k="work job production mlops">Monitored deployed models, retrained them on new data and managed concept drift.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <p class="when">2013 to present</p>
+        <div>
+          <h3>Volunteer, World Scout Organization</h3>
+          <ul>
+            <li data-p="Volunteer, World Scout Organization" data-k="volunteering leadership">Lead community service projects and mentor young scouts in teamwork, leadership and problem solving.</li>
+            <li data-p="Volunteer, World Scout Organization" data-k="volunteering leadership">Coordinate logistics for outdoor training camps and awareness campaigns.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="skills">
+    <h2>Skills</h2>
+    <p class="hint">Pick a skill to see where I’ve used it.</p>
+    <div class="skills">
+      <div><h3>LLMs and agents</h3><p class="tags" data-p="Skills: LLMs and agents"><button type="button" data-u="strat" aria-pressed="false">Agentic AI</button> <button type="button" data-u="strat bee pulseid agrodoc doc fodas" aria-pressed="false">LLM apps</button> <button type="button" data-u="agrodoc pulseid doc" aria-pressed="false">RAG</button> <button type="button" data-u="strat bee" aria-pressed="false">Workflow automation</button> <span>Natural language processing</span></p></div>
+      <div><h3>Machine learning</h3><p class="tags" data-p="Skills: machine learning"><button type="button" data-u="skin mri road" aria-pressed="false">Deep learning</button> <button type="button" data-u="skin mri road ocr" aria-pressed="false">Computer vision</button> <button type="button" data-u="skin mri" aria-pressed="false">TensorFlow</button> <button type="button" data-u="skin" aria-pressed="false">Transfer learning</button> <button type="button" data-u="sgt" aria-pressed="false">Classical ML</button> <span>Scikit-learn</span> <span>OpenCV</span> <span>Feature engineering</span> <span>Statistical modeling</span></p></div>
+      <div><h3>Building and shipping</h3><p class="tags" data-p="Skills: building and shipping" data-k="deploy production"><button type="button" data-u="pulseid doc sgt" aria-pressed="false">FastAPI</button> <button type="button" data-u="agrodoc sgt" aria-pressed="false">Flask</button> <button type="button" data-u="agrodoc doc pulseid" aria-pressed="false">React</button> <button type="button" data-u="pulseid agrodoc" aria-pressed="false">TypeScript</button> <button type="button" data-u="agrodoc doc" aria-pressed="false">ChromaDB</button> <button type="button" data-u="pulseid" aria-pressed="false">PostgreSQL</button> <button type="button" data-u="fodas" aria-pressed="false">Flutter</button> <button type="button" data-u="sgt" aria-pressed="false">AWS and GCP</button></p></div>
+      <div><h3>Data</h3><p class="tags" data-p="Skills: data"><span>Python</span> <span>SQL</span> <span>Exploratory data analysis</span> <span>Data visualization</span></p></div>
+    </div>
+    <div class="used" id="used" aria-live="polite"></div>
+
+    <div class="two">
+      <div>
+        <h2>Education</h2>
+        <h3>Bachelor in Computer Science</h3>
+        <p data-p="Education" data-k="study degree university studied bachelor computer science">Karakorum International University, Gilgit, 2022 to 2026</p>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li data-p="Certification" data-k="study course">IBM Data Science Professional Certificate</li>
+          <li data-p="Certification" data-k="study course">Develop Generative AI Applications: Get Started, IBM</li>
+          <li data-p="Certification" data-k="study course">Introduction to Generative AI with AWS</li>
+          <li data-p="Certification" data-k="study course data science">6-month AI and data science course, NUST</li>
+          <li data-p="Certification" data-k="study course">Essential Generative AI Training, Pak Angels</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact night" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-lead"><h2>Have a project or a role in mind?</h2>
+    <p class="addr">Or write to <a href="mailto:israrmir606@gmail.com">israrmir606@gmail.com</a></p>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/israr-hussain-mir">LinkedIn</a></li>
+      <li><a href="https://github.com/israrhussainglt">GitHub</a></li>
+      <li><a href="https://www.upwork.com/freelancers/~0137f608972a077402">Upwork</a></li>
+      <li><a href="https://www.fiverr.com/sellers/israrhussain422">Fiverr</a></li>
+    </ul></div>
+    <form id="mail-form">
+      <fieldset>
+        <legend>What’s it about?</legend>
+        <label><input type="radio" name="topic" value="A role" checked> A role</label>
+        <label><input type="radio" name="topic" value="A freelance project"> A freelance project</label>
+        <label><input type="radio" name="topic" value="A question"> A question</label>
+      </fieldset>
+      <label for="msg">Your message</label>
+      <textarea id="msg" rows="4"></textarea>
+      <p class="actions"><button class="btn" type="submit">Open in my email app</button> <button class="btn btn-quiet" id="copy" type="button">Copy email address</button></p>
+    </form>
+    
+    
+    
+  </div>
+</footer>
+<script src="script.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" integrity="sha384-RQrdVij4tV17GVCNldm7ZbzebBRU7iihAQXwoA4F85FcNnzI8ONL7CQz4U/GWj1D" crossorigin="anonymous"></script>
+<script defer src="motion.js"></script>
+</body>
+</html>
